@@ -595,7 +595,7 @@ def _call_claude_once(full_prompt: str, system: str, extra_flags: list[str] | No
         "--system-prompt", system,
         "--allowedTools", CLAUDE_TOOLS,
         "--permission-mode", "bypassPermissions",
-        "--max-turns", "3",
+        "--max-turns", "20",
     ]
     if extra_flags:
         cmd.extend(extra_flags)
